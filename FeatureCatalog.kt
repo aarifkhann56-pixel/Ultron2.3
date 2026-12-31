@@ -1,0 +1,63 @@
+package com.ultron.ai.engines
+
+data class UltronFeature(
+    val id: Int,
+    val title: String,
+    val description: String,
+    val status: String
+)
+
+object FeatureCatalog {
+    val features = listOf(
+        UltronFeature(1, "Gemini AI Chat", "Cloud AI conversation", "STARTER"),
+        UltronFeature(2, "Five Assistant Personas", "JARVIS, VENOM, ULTRON, SCARLET, HAYAT", "BASIC"),
+        UltronFeature(3, "Super Brain Notes", "Save and recall local notes", "BASIC"),
+        UltronFeature(4, "Voice Output", "Android Text to Speech", "BASIC"),
+        UltronFeature(5, "Voice Input", "Android speech recognition", "BASIC"),
+        UltronFeature(6, "System Doctor", "Device and storage report", "BASIC"),
+        UltronFeature(7, "Action History", "Recent local action log", "BASIC"),
+        UltronFeature(8, "Autonomous Task Planner", "Create task plans; no automatic execution", "BASIC"),
+        UltronFeature(9, "App Launcher", "Open an installed app by package name", "BASIC"),
+        UltronFeature(10, "Floating ORB", "User-enabled overlay launcher", "BASIC"),
+        UltronFeature(11, "Notification Listener", "Read notification metadata after permission", "OPTIONAL"),
+        UltronFeature(12, "Accessibility Observer", "Observe accessibility events after permission", "OPTIONAL"),
+        UltronFeature(13, "Wake Word", "Always-on custom wake phrase", "PLANNED"),
+        UltronFeature(14, "Owner Voice Verification", "Local speaker verification", "PLANNED"),
+        UltronFeature(15, "Secure API Vault", "Android Keystore encrypted key storage", "PLANNED"),
+        UltronFeature(16, "Conversation Context", "Persist selected chat context", "PLANNED"),
+        UltronFeature(17, "Model Router", "Route requests to configured providers", "PLANNED"),
+        UltronFeature(18, "OpenRouter Provider", "Optional OpenRouter connection", "PLANNED"),
+        UltronFeature(19, "Custom API Provider", "Configurable compatible endpoint", "PLANNED"),
+        UltronFeature(20, "Offline Command Engine", "Local commands without network", "PLANNED"),
+        UltronFeature(21, "Reminder Engine", "Local reminders and alarms", "PLANNED"),
+        UltronFeature(22, "Calendar Integration", "Calendar permission and event workflow", "PLANNED"),
+        UltronFeature(23, "Weather Engine", "Weather provider integration", "PLANNED"),
+        UltronFeature(24, "News Engine", "Live news provider integration", "PLANNED"),
+        UltronFeature(25, "Web Research", "Search and summarize public sources", "PLANNED"),
+        UltronFeature(26, "File Search", "Find files selected by the user", "PLANNED"),
+        UltronFeature(27, "Voice File Download", "Download only user-approved URLs", "PLANNED"),
+        UltronFeature(28, "Document Reader", "Read user-selected PDF and text files", "PLANNED"),
+        UltronFeature(29, "RAG Knowledge Base", "Retrieve answers from user documents", "PLANNED"),
+        UltronFeature(30, "Vector Memory", "Semantic similarity search", "PLANNED"),
+        UltronFeature(31, "MCP Tool Connector", "Connect explicitly configured tools", "PLANNED"),
+        UltronFeature(32, "Workflow Builder", "User-approved multi-step workflows", "PLANNED"),
+        UltronFeature(33, "Multi-Agent Coordinator", "Delegate tasks to specialized agents", "PLANNED"),
+        UltronFeature(34, "Screen Understanding", "User-initiated screen capture and analysis", "PLANNED"),
+        UltronFeature(35, "App Automation", "App-specific user-approved actions", "PLANNED"),
+        UltronFeature(36, "Notification Reply", "Reply only after user confirmation", "PLANNED"),
+        UltronFeature(37, "Quiet Hours", "Scheduled do-not-disturb behavior", "PLANNED"),
+        UltronFeature(38, "Voice Studio", "Speech rate, pitch and voice selection", "PLANNED"),
+        UltronFeature(39, "ORB Appearance", "Color, size, opacity and position", "PLANNED"),
+        UltronFeature(40, "Permission Center", "Explain and open Android permission settings", "PLANNED"),
+        UltronFeature(41, "Security Monitor", "App permission and privacy status", "PLANNED"),
+        UltronFeature(42, "Crash Recovery", "Error reporting and safe recovery", "PLANNED"),
+        UltronFeature(43, "Backup and Restore", "Export and restore app settings", "PLANNED"),
+        UltronFeature(44, "Memory Manager", "Review, edit and delete saved notes", "PLANNED"),
+        UltronFeature(45, "Language Router", "Hindi, English and Hinglish response mode", "PLANNED"),
+        UltronFeature(46, "Personality Profiles", "Per-persona voice and response style", "PLANNED"),
+        UltronFeature(47, "Usage Dashboard", "API usage and request history", "PLANNED"),
+        UltronFeature(48, "Network Monitor", "Connectivity and API reachability", "PLANNED"),
+        UltronFeature(49, "Battery Monitor", "Battery level and charging state", "PLANNED"),
+        UltronFeature(50, "Release Builder", "Signed release APK workflow", "PLANNED")
+    )
+}

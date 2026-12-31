@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ULTRON2.0</string>
+    <string name="accessibility_description">ULTRON screen interaction, only when explicitly enabled by the owner.</string>
+</resources>

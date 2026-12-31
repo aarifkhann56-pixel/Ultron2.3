@@ -1,0 +1,50 @@
+ULTRON2.0 PLUS – ADDITIONAL FEATURE OPTIONS
+===========================================
+
+इस ZIP में मूल Kotlin starter project के साथ 50 फीचर्स की FeatureCatalog सूची भी है।
+FeatureCatalog.kt ऐप के अंदर उपलब्ध/योजना-बद्ध फीचर्स का structured catalog देता है।
+
+पहले से मौजूद starter modules (जहाँ लागू हों):
+- Gemini chat
+- पाँच persona नाम
+- Local memory/notes
+- Text-to-Speech
+- System Doctor
+- Action History
+- Task Planner
+- App Launcher
+- Floating ORB
+- Notification listener
+- Accessibility event observer
+
+अतिरिक्त प्रस्तावित विकल्प:
+- Wake word और owner voice verification
+- Android Keystore API key vault
+- Conversation context और model router
+- OpenRouter और Custom API provider
+- Offline commands, reminders, calendar
+- Weather, news और web research
+- File search, approved downloads, document reader
+- RAG, vector memory, MCP, workflow builder
+- Multi-agent coordinator
+- User-initiated screen understanding
+- User-confirmed app automation और notification reply
+- Quiet hours, Voice Studio, ORB customization
+- Permission Center, Security Monitor, Crash Recovery
+- Backup/Restore, Memory Manager, language/personality profiles
+- Usage, network और battery dashboards
+- Signed release APK workflow
+
+महत्वपूर्ण:
+"PLANNED" का अर्थ है कि फीचर का नाम/योजना जोड़ी गई है; वह अभी पूर्ण रूप से implement नहीं है।
+यह ZIP एक Android Kotlin starter project है, 50 fully working features वाला production APK नहीं।
+Accessibility, notifications, overlay, microphone और files के लिए Android permission/consent चाहिए।
+Autonomous actions हमेशा user approval के साथ design करें।
+Gemini key को starter में SharedPreferences में रखना encrypted storage नहीं है।
+Production use से पहले Android Keystore encryption, privacy review, testing और signing जरूरी है।
+
+Build:
+  gradle assembleDebug --no-daemon
+
+APK:
+  app/build/outputs/apk/debug/app-debug.apk
